@@ -86,16 +86,20 @@ const ability_banlist = new Set(
   ]
 )
 
+// Weigh towards HP/SPDEF/SPATK of first parent and ATK/DEF/SPD of second parent
+function makeFusionStats(momStats, dadStats) {
+  return momStats.map((s,i) => Math.floor([0,3,4].includes(i) ? (s*2/3) + (dadStats[i]/3) : (dadStats[i]*2/3) + (s/3)));
+}
+
 export async function makeFusion(momId, dadId) {
   const mommy = JSON.parse(fs.readFileSync(`./data/${momId}.json`, 'utf8'));
   const daddy = JSON.parse(fs.readFileSync(`./data/${dadId}.json`, 'utf8'));
 
   // here we pick the combination of parents with the better stat total (via recursion)
-  const mst = mommy.stats;
-  const dst = daddy.stats;
-  const momdad = mst[0] + mst[3] + mst[4] + dst[1] + dst[2] + dst[5];
-  const dadmom = dst[0] + dst[3] + dst[4] + mst[1] + mst[2] + mst[5];
-  if (dadmom > momdad) return makeFusion(dadId, momId); // t4t love is love
+  console.log(mommy.stats); console.log(daddy.stats);
+  const momdad = makeFusionStats(mommy.stats, daddy.stats);
+  const dadmom = makeFusionStats(daddy.stats, mommy.stats);
+  if (dadmom.reduce((a,b) => a+b, 0) > momdad.reduce((a,b) => a+b, 0)) return makeFusion(dadId, momId); // t4t love is love
 
   const mompool = new Set(mommy.moves);
   const dadpool = new Set(daddy.moves);
@@ -117,7 +121,7 @@ export async function makeFusion(momId, dadId) {
   , imgUrl: imgUrl
   , abilities: Array.from(new Set(mommy.abilities.concat(daddy.abilities)).difference(ability_banlist))
   , pool: Array.from(babypool.difference(move_banlist))
-  , stats: [mst[0], mst[3], mst[4], dst[1], dst[2], dst[5]]
+  , stats: momdad
   , momId: momId
   , dadId: dadId
   };
