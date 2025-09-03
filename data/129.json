@@ -1,0 +1,5 @@
+{"name": "Magikarp",
+"stats": [20, 10, 55, 15, 20, 80],
+"moves": ["SPLASH","TACKLE","FLAIL","BOUNCE",""],
+"abilities": ["SWIFTSWIM","RATTLED",""]
+}

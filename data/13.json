@@ -1,0 +1,5 @@
+{"name": "Weedle",
+"stats": [40, 35, 30, 20, 20, 50],
+"moves": ["POISONSTING","STRINGSHOT","BUGBITE","BUGBITE","ELECTROWEB","STRINGSHOT",""],
+"abilities": ["SHIELDDUST","RUNAWAY",""]
+}

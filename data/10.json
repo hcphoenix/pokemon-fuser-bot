@@ -1,0 +1,5 @@
+{"name": "Caterpie",
+"stats": [45, 30, 35, 20, 20, 45],
+"moves": ["TACKLE","STRINGSHOT","BUGBITE","BUGBITE","ELECTROWEB","SNORE","STRINGSHOT",""],
+"abilities": ["SHIELDDUST","RUNAWAY",""]
+}

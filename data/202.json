@@ -1,0 +1,5 @@
+{"name": "Wobbuffet",
+"stats": [190, 33, 58, 33, 58, 33],
+"moves": ["COUNTER","MIRRORCOAT","SAFEGUARD","DESTINYBOND","SAFEGUARD","TELEPORT",""],
+"abilities": ["SHADOWTAG","TELEPATHY",""]
+}

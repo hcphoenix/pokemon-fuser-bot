@@ -1,0 +1,5 @@
+{"name": "Kakuna",
+"stats": [45, 25, 50, 25, 25, 35],
+"moves": ["HARDEN","HARDEN","BUGBITE","ELECTROWEB","IRONDEFENSE","STRINGSHOT",""],
+"abilities": ["SHEDSKIN","SHEDSKIN",""]
+}

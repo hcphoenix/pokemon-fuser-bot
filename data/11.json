@@ -1,0 +1,5 @@
+{"name": "Metapod",
+"stats": [50, 20, 55, 25, 25, 30],
+"moves": ["HARDEN","HARDEN","BUGBITE","ELECTROWEB","IRONDEFENSE","STRINGSHOT",""],
+"abilities": ["SHEDSKIN","SHEDSKIN",""]
+}

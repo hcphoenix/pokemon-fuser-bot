@@ -1,0 +1,5 @@
+{"name": "Beldum",
+"stats": [40, 55, 80, 35, 60, 30],
+"moves": ["TAKEDOWN","IRONDEFENSE","IRONHEAD","ZENHEADBUTT","TELEPORT",""],
+"abilities": ["CLEARBODY","LIGHTMETAL",""]
+}
